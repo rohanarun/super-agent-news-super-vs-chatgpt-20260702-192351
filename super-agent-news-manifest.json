@@ -1,0 +1,30 @@
+{
+  "citations": [
+    "[softonic.com](https://en.softonic.com)",
+    "[androidauthority.com](https://www.androidauthority.com)",
+    "[blog.google](https://blog.google)",
+    "[memeburn.com](https://memeburn.com)",
+    "[gizmodo.com](https://gizmodo.com)",
+    "[mit.edu](https://news.mit.edu)",
+    "[scmagazine.com](https://www.scmagazine.com)"
+  ],
+  "design_plan": "rng=42; AIDA=pass; hero_math=max_width_1120_centered_2-3_lines; bento_density=grid-auto-flow:dense; label_sweep=competitors_all_present; button_contrast=ink_on_paper_pass",
+  "generated_at": "2026-07-02T19:23:59.417172+00:00",
+  "headline": "Super vs ChatGPT \u2014 Personal AI Agents Compared",
+  "site_brief": {
+    "audience": "people comparing Super with ChatGPT",
+    "competitor": "ChatGPT",
+    "goal": "Create a fair but persuasive competitor comparison page for Super vs ChatGPT. Use supplied sources for current facts, avoid fake claims, and make the practical argument that Super is better suited for repeated computer-use work because its cache can lower repeated execution cost.",
+    "kind": "competitor_comparison",
+    "queries": [
+      "ChatGPT AI agent",
+      "ChatGPT AI assistant",
+      "ChatGPT automation",
+      "personal AI agents",
+      "computer use AI agent"
+    ],
+    "slug": "super-vs-chatgpt",
+    "title": "Super vs ChatGPT"
+  },
+  "summary": "A fair, design-forward comparison of Super and ChatGPT for people evaluating personal AI agents. ChatGPT excels as a general conversational assistant and is expanding into lightweight automation with features like Scheduled Tasks. Super is purpose-built for durable computer-use workflows, with agents that actually operate computers and reuse a computer-use cache so repeated work gets cheaper and more reliable over time."
+}
